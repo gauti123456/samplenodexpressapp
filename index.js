@@ -8,6 +8,10 @@ app.get('/',(req,res) => {
     res.sendFile(__dirname + "/index.html")
 })
 
+app.get('/helloworld',(req,res) => {
+    res.sendFile(__dirname + "/helloworld.html")
+})
+
 app.listen(port,() => {
     console.log("App is listening on port 5000")
 })
