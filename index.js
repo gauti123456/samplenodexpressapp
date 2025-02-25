@@ -2,7 +2,7 @@ const express = require('express')
 
 const app = express()
 
-const port = process.env.port
+const port = 127.0.0.1
 
 app.get('/',(req,res) => {
     res.sendFile(__dirname + "/index.html")
