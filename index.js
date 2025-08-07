@@ -1,13 +1,21 @@
 const express = require('express');
 const app = express();
 
-// Use port 5000 or the environment variable PORT (Fly.io sets this automatically)
-const port = 5000;
+// Use environment PORT if provided (e.g., by cloud platforms); fallback to 5000
+const port = process.env.PORT ? Number(process.env.PORT) : 5000;
 
+/**
+ * GET /
+ * Serves the root HTML page.
+ */
 app.get('/', (req, res) => {
     res.sendFile(__dirname + "/index.html");
 });
 
+/**
+ * GET /helloworld
+ * Serves the hello world HTML page.
+ */
 app.get('/helloworld', (req, res) => {
     res.sendFile(__dirname + "/helloworld.html");
 });
