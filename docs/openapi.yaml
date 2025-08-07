@@ -1,0 +1,32 @@
+openapi: 3.0.3
+info:
+  title: Sample Node Express App API
+  version: 1.0.0
+  description: Minimal API serving static HTML pages.
+servers:
+  - url: http://localhost:5000
+paths:
+  /:
+    get:
+      summary: Get home page
+      description: Returns the index.html page.
+      responses:
+        '200':
+          description: HTML response
+          content:
+            text/html:
+              schema:
+                type: string
+                description: Raw HTML content
+  /helloworld:
+    get:
+      summary: Get Hello World page
+      description: Returns the helloworld.html page.
+      responses:
+        '200':
+          description: HTML response
+          content:
+            text/html:
+              schema:
+                type: string
+                description: Raw HTML content
